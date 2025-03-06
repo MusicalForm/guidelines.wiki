@@ -2,8 +2,8 @@
 
 # What is form? (Working definition)
 
-# Defining the tas
-test 1 test 1
+# Defining the task
+
 # Syntax
 
 # Vocabulary of formal concepts
