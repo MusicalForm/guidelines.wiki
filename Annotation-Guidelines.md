@@ -1,8 +1,6 @@
 # Intro
 
-# What is form? (Working definition)
-
-[[What is Form?]]
+# [[What is form? (Working definition)]]
 
 # Defining the task
 
