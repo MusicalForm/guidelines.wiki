@@ -6,9 +6,16 @@
 
 # Defining the task
 
+[[Defining the task]]
+
 # Syntax
 
+[[Syntax]]
+
 # Vocabulary of formal concepts
+
+[[Vocabulary of formal concepts]]
+
 ## Classical Style
 ## Pop Rock
 
