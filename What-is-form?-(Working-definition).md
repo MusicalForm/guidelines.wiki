@@ -7,3 +7,5 @@ Although there is no universally shared understanding of musical form, we wish t
 (3) Functionality: Groups do not only occur at a certain position within the overall structure, but can also express their form-functionality (i.e., their temporal qualities) through their intrinsic features. They may project a sense of beginning, middle, or end at different hierarchical levels.
 
 (4) Hybrid form:
+
+(5) Similarity: Groups may be repetitions or variations of other groups, or they express a contrast to other groups.
