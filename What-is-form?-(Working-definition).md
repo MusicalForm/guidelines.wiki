@@ -1,7 +1,9 @@
 Although there is no universally shared understanding of musical form, we wish to propose a working definition that contains typical components of form:
 
-(1) Segmentation: The auditory stream of events is usually subdivided (or grouped) into larger chunks of events. Segmentation may be based on a variety of factors such as gestalt principles or closing patterns such as cadences.
+(1) Segmentation: The auditory stream of events is usually subdivided (or grouped) into larger chunks of events. Segmentation may be based on a variety of factors such as gestalt principles or closing patterns such as cadences. Furthermore, adjacent groups may be disjunct or conjunct (phrase overlap).
 
 (2) Hierarchy: Groups of events can be summarized into ever larger groups, thus creating hierarchical relationships between them.
 
 (3) Functionality: Groups do not only occur at a certain position within the overall structure, but can also express their form-functionality (i.e., their temporal qualities) through their intrinsic features. They may project a sense of beginning, middle, or end at different hierarchical levels.
+
+(4) Hybrid form:
