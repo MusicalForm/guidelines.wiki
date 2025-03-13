@@ -9,3 +9,5 @@ Although there is no universally shared understanding of musical form, we wish t
 (4) Hybrid form:
 
 (5) Similarity: Groups may be repetitions or variations of other groups, or they express a contrast to other groups.
+
+(6) Formal templates: the ordering of groups as well as the functionalities they express may be such that typical patterns emerge which we refer to as formal templates (e.g., minuet form, rondo form, sonata form, etc.).
