@@ -4,7 +4,7 @@ In TiLiA, each element in a hierarchy timeline can be given a label. The use of 
 
 `0: mvt1|sonata.type1, 1: exp, 2: 1st zone, 3: 1st|sent, 4: pres, 5: bi`
 
-The position within the hierarchical structure no longer has to be specified by an integer, since it is captured within the hierarchy timeline. 
+When Using TiLiA, the position within the hierarchical structure no longer has to be specified by an integer, since it is captured within the hierarchy timeline. 
 
 * It is possible to clarify the formal types (e.g., the type of sonata) used to realise a particular formal function (such as a first movement, or exposition) by using the pipe symbol (|). In the case above, in level 0 we are dealing with a so-called type 1 sonata-form movement (Hepokoski & Darcy, 2006b), whereas the 1st theme (level 3) is realised as a Caplinian sentence.
 
@@ -41,4 +41,6 @@ tokens with greater-than (>) or a less-than (<) symbols, or both (<>); see Figur
 When the transformation occurs within a single formal level, the three symbols stand
 for the three possible directions: > for forward transformation (Horton, 2017), < for retrospective transformation (Martin & Vande Moortele, 2014), and <> for bidirectional
 transformation (Vande Moortele, 2013).
+
+![grafik](https://github.com/user-attachments/assets/38e43dbb-12d2-427a-972d-b3c2ccf829de)
 
