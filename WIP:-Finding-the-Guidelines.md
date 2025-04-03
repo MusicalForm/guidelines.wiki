@@ -1,0 +1,27 @@
+## Rule: Every hierarchical form analysis must have a top level, spanning across the entire annotated section uninterrupted.
+
+![grafik](https://github.com/user-attachments/assets/4b82e494-f160-4f6d-a62a-8c1e00ff36fe)
+
+Should become:
+
+![grafik](https://github.com/user-attachments/assets/5f0e0983-9e1a-4ce8-96a4-04f3b3db2645)
+
+## Rule: Repeated sections should be obvious from the context. In general, a % sign should imply that the entire section to the left of the label on the same hierarchical level, is repeated verbatim.
+
+In this example, the first % is clearly refering to the "A" section, however, the second (marked) one is actually refering to the previous two red sections infront of it, which is only apparent to the human eye, taking into account the length:
+
+![grafik](https://github.com/user-attachments/assets/5f54ccb5-8cf5-4a0d-85b7-ac75fa003e72)
+
+I suggest grouping the sections up in this case (both the repeated As and the BA in the second part).
+
+![grafik](https://github.com/user-attachments/assets/8969b5ba-ebea-45f1-8f3f-46e9e3087428)
+
+However, this solution is also inconsistent, as the repeated 2nd section is not grouped up. To align the levels, we would need to leave one level out in the first part: 
+
+## Rule: Segments of the same type of level (section, phrase, idea...) should be aligned with each other, even if it means skipping a level for one of the elements:
+
+![grafik](https://github.com/user-attachments/assets/364f5ddb-491a-44d4-991a-cb8d4a7c2a50)
+
+Now there is some awkwardness regarding the naming and the pipe symbols. 2nd contains "2nd" and its repeat, so maybe it makes sense to add a "section_repeat" as a type of realisation for an overarching segment?:
+
+![grafik](https://github.com/user-attachments/assets/75d24297-95c5-434e-aae7-3e9488aa78f2)
