@@ -7,3 +7,24 @@ Basic information about how to install and use TiLiA can be found at
 * [TiLiA Website](https://tilia-ad98d.web.app/help)
 * [TiLiA Youtube Channel](https://www.youtube.com/@tilia-app)
 * [TiLiA GitHub](https://github.com/TimeLineAnnotator/desktop)
+
+# Preparing a new TiLiA file for analysis
+
+## Analysis with a score aligned with an audio recording
+
+What you need:
+
+* a working Python environment with Python 3.10 or newer (we recommend [Miniconda](https://docs.anaconda.com/miniconda/))
+* a MuseScore file of the piece in question
+* an audio recording, possibly one in the public domain so that it can be shared
+  * first stop: [IMSLP](https://imslp.org/)
+  * [Creative Commons Search](https://search.creativecommons.org/)
+  * [MusOpen](https://musopen.org/) (requires log-in)
+  * [archive.org](https://archive.org/)
+  * [Musical Heritage Organization](https://pool.musicalheritage.org)
+
+Then you can:
+
+* head to [johentsch/ms3_realtime](https://github.com/johentsch/ms3_realtime/) and do the 
+  [first-time setup](https://github.com/johentsch/ms3_realtime/#first-time-setup)
+* follow the instructions under [Deriving timelines from aligned notes](https://github.com/johentsch/ms3_realtime/#deriving-timelines-from-aligned-notes)
