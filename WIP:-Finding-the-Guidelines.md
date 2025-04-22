@@ -1,3 +1,5 @@
+# Using Hierarchy Timelines to encode a form analysis
+
 ## Rule: Every hierarchical form analysis must have a top level, spanning across the entire annotated section uninterrupted.
 
 ![grafik](https://github.com/user-attachments/assets/4b82e494-f160-4f6d-a62a-8c1e00ff36fe)
@@ -5,6 +7,15 @@
 Should become:
 
 ![grafik](https://github.com/user-attachments/assets/5f0e0983-9e1a-4ce8-96a4-04f3b3db2645)
+
+The part before the pipe symbol should be used to identify the music in the context 
+
+**Examples**:
+* `mov2|minuet+trio` - The third movement of a sonata cycle, realized as a minuet with trio.
+* `track04|strophic` - The fourth track in a rock album, which happens to be written in a strophic form.
+* `exp|continuous` - here the analysis only deals with the exposition section of a movement, so that is the head level.
+
+If the piece is understood to be independent of any larger context, we can use generic names such as "piece", "track", "song" etc.
 
 ## Rule: Repeated sections should be obvious from the context. In general, a % sign should imply that the entire section to the left of the label on the same hierarchical level, is repeated verbatim.
 
