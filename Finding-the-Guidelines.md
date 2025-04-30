@@ -1,6 +1,16 @@
+# TiLiA Layout
+
+Each TiLiA File is made up of the following timeline elements:
+* One or more Hierarchy Timelines for the form analysis itself
+* Beat Timeline
+* A Marker timelines (for Cadences)
+* optional: Harmony Timeline
+* optional: Marker Timeline for notes and comments
+* Score Time with MusicXML
+
 # Using Hierarchy Timelines to encode a form analysis
 
-## Rule: Every hierarchical form analysis must have a top level, spanning across the entire annotated section uninterrupted.
+## Rule 1: Every hierarchical form analysis must have a top level, spanning across the entire annotated section uninterrupted.
 
 ![grafik](https://github.com/user-attachments/assets/4b82e494-f160-4f6d-a62a-8c1e00ff36fe)
 
@@ -16,6 +26,16 @@ The part before the pipe symbol should be used to identify the music in the cont
 * `exp|continuous` - here the analysis only deals with the exposition section of a movement, so that is the head level.
 
 If the piece is understood to be independent of any larger context, we can use generic names such as "piece", "track", "song" etc.
+
+## Rule 2: The lowest level of the hierarchy should correspond to _individual musical ideas_. For example in a Caplin Style: `bi` (basic idea), `ci` (contrasting idea), `cad` (cadential), `mod` (model of a sequence), `seq`... 
+
+## Rule 3: Labeling 
+
+`"main_theme": theme|sent`
+
+main_theme: Assigned label
+theme: Formal function
+sent: Formal Type
 
 ## Rule: Repeated sections should be obvious from the context. In general, a % sign should imply that the entire section to the left of the label on the same hierarchical level, is repeated verbatim.
 
