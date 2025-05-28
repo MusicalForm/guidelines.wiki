@@ -4,6 +4,7 @@ The vocabulary of formal concepts referrering to formal functions is being order
 Piece level
 
 Movement level
+
 * Sonata form
 * Minuet form
 * Rondo form
@@ -11,6 +12,7 @@ Movement level
 
 
 Section level
+
 * 1st section / 2nd section / 3rd section
 * Exposition
 * Development
@@ -23,10 +25,12 @@ Section level
 * Contrasting middle
 
 Theme level
+
 * Main theme / Primary theme (zone)
 * Subordinate theme / Second theme (zone)
 
 Subthematic level
+
 * Basic idea
 * Contrasting idea
 * Cadential idea
