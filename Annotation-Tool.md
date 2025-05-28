@@ -41,3 +41,10 @@ Instructions are in the [same document over there @ ms3_realtime](https://github
 ### Import the score
 
 1. If the score contains annotations, you first need to remove them.
+
+## Re-align an existing TiLiA analyses
+
+1. What you need:
+   * the TiLiA project exported to JSON
+   * the audio file to re-align the project to
+   * a MuseScore file corresponding to the recording (e.g. when someone does not play repeats, these repeats need to be removed from the score)
