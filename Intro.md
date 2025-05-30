@@ -10,4 +10,5 @@ Although there is no universally shared understanding of musical form, we wish t
 
 (5) Formal templates: the ordering of groups as well as the functionalities they express may be such that typical patterns emerge which we refer to as formal templates (e.g., minuet form, rondo form, sonata form, etc.). Formal designs may be the result of the combination of two (or more) formal types (e.g., a theme combining elements from a "sentence" and a "period"); this is known as hybrid form.
 
-Reinterpretation
+* Reinterpretation
+* What is not form?
