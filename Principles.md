@@ -9,6 +9,7 @@ This section uses Frédéric Chopin: Mazurka in A-flat major, op. 24, 3 (1835) (
 ![Chopin_Overview](figs/Chopin_Overview.png)
 
 Each TiLiA File is made up of the following timeline elements:
+
 * A free [audio recording](https://imslp.org/wiki/Special:ReverseLookup/477313) of the piece, imported locally
 * One or more Hierarchy Timelines for the form analysis itself
 * A Beat Timeline
@@ -34,6 +35,7 @@ These segments should be grouped up one more time, as above.
 Labeling of the top level: The part before the pipe symbol may be used to identify the music in a larger context, e.g. as a first movement of a sonata cycle. While the part after the symbol indicates what kind of form the piece as a whole has. If the piece is understood to be independent of any larger context, you can use generic names such as "piece", "track", "song" etc. The Chopin example was titled in this way, which indicates the interpretation that opus 24 is a rather loosely connected set of individual pieces, rather than a cycle expected to be heard in sequence.
 
 **Other Examples**:
+
 * `mov2|minuet_and_trio` - The third movement of a sonata cycle, realized as a minuet with trio.
 * `track04|strophic` - The fourth track in a rock album, which happens to be written in a strophic form (no chorus).
 * `exp|continuous` - here the analysis only deals with the exposition section of a movement, so that is the head level. The exposition is continuous because it does not have a medial caesura or clear secondary theme zone.

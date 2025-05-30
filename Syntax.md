@@ -2,7 +2,7 @@
 title: Syntax
 ---
 
-In TiLiA, each element in a hierarchy timeline should be given a label. The use of labels should follow a syntax, which extends that of [Gotham & Ireland (2019)](https://github.com/MarkGotham/Taking-Form). This page outlines the most important features of this syntax.
+In TiLiA, each element in a hierarchy timeline should be given a label. The use of labels should follow a syntax, which extends that of @Gotham2019_TakingFormRepresentation. This page outlines the most important features of this syntax.
 
 ## Hierarchical Levels
 
@@ -30,10 +30,11 @@ appended to any label indicates that the re-occurrence of the relevant function 
 
 To avoid ambiguous references, it is possible to assign unique custom names to components that you wish to reference in other places, for example `main_theme: theme|sent `, means that we call this theme (realised as a sentence) "main_theme", so if we later write `coda [main_theme]` it is clear that the coda is repeating that particular theme, not another.
 
-## Formal transformation:
-*‘Form-functional transformation’ (Dahlhaus, 1987;
-Schmalfeldt, 2011) is expressed in our standard by separating the two functional
-tokens with greater-than (`>`) or a less-than (`<`) symbols, or both (`<>`). When the transformation occurs within a single formal level, the three symbols stand for the three possible directions: `>` for forward transformation (Horton, 2017), `<` for retrospective transformation (Martin & Vande Moortele, 2014), and `<>` for bidirectional transformation (Vande Moortele, 2013).
+## Formal transformation
+
+‘Form-functional transformation’ [@Dahlhaus1987_BeethovenUndSeine;
+@Schmalfeldt2011_ProcessBecomingAnalytic] is expressed in our standard by separating the two functional
+tokens with greater-than (`>`) or a less-than (`<`) symbols, or both (`<>`). When the transformation occurs within a single formal level, the three symbols stand for the three possible directions: `>` for forward transformation [@Horton2017_CriteriaTheoryNineteenthCentury], `<` for retrospective transformation [@Martin2014_FormalFunctionsRetrospective], and `<>` for bidirectional transformation [@VandeMoortele2013_SearchRomanticForm].
 
 ## Ambiguity, diverging interpretations or multi-dimensional forms
 
@@ -41,3 +42,5 @@ Uncertain labels can be highlighted using a question mark. There are also cases 
 
 
 # Tables (to be added)
+
+# References
