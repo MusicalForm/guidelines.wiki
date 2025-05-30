@@ -15,11 +15,13 @@ Basic information about how to install and use TiLiA can be found at:
 * [TiLiA GitHub](https://github.com/TimeLineAnnotator/desktop)
 
 **Miscellaneous Workflow Tips:**
-* Make sure that the file is saved in a non-temporary folder (e.g. somewhere under "Desktop" or "Documents")
+* Make sure that the file is saved in a non-temporary folder.
 * The saved .tla files cannot be opened by simply clicking on them. This means you always have to open the app first and then the file from the app.
 * Save your file regularly to avoid losing progress. You may also track changes via git to better remedy file corruption.
 * If the app crashes while you have not saved for a long time, you can check whether a file has been saved in the ‘Autosaves’ folder (File => Open Autosaves Folder => Copy path; then File => Open => Select path to Autosaves folder and open the last saved version)
-* Depending on what you find easier for the music, you may either proceed from larger sections to smaller ones in a top-down way (=> create child, then split the child, shortcut: s), or identify small formal units and group them from the bottom upwards (shortcut: g).
+* Depending on what you find easier for the music, you may either proceed from larger sections to smaller ones in a top-down way (=> create child, then split the child, shortcut: s), or identify small formal units and group them upwards (shortcut: g).
+
+Please refer to the **Principles** page for detailed guidance on how to use the app in the context of this project.
 
 # For curators
 
