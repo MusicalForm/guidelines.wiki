@@ -52,9 +52,7 @@ To avoid ambiguous references, it is possible to assign unique custom names to c
 
 # Formal transformation
 
-‘Form-functional transformation’ [@Dahlhaus1987_BeethovenUndSeine;
-@Schmalfeldt2011_ProcessBecomingAnalytic] is expressed in our standard by separating the two functional
-tokens with greater-than (`>`) or a less-than (`<`) symbols, or both (`<>`). When the transformation occurs within a single formal level, the three symbols stand for the three possible directions: `>` for forward transformation [@Horton2017_CriteriaTheoryNineteenthCentury], `<` for retrospective transformation [@Martin2014_FormalFunctionsRetrospective], and `<>` for bidirectional transformation [@VandeMoortele2013_SearchRomanticForm].
+‘Form-functional transformation’ [@Dahlhaus1987_BeethovenUndSeine; @Schmalfeldt2011_ProcessBecomingAnalytic] is expressed in our standard by separating the two functional tokens with greater-than (`>`) or a less-than (`<`) symbols, or both (`<>`). When the transformation occurs within a single formal level, the three symbols stand for the three possible directions: `>` for forward transformation [@Horton2017_CriteriaTheoryNineteenthCentury], `<` for retrospective transformation [@Martin2014_FormalFunctionsRetrospective], and `<>` for bidirectional transformation [@VandeMoortele2013_SearchRomanticForm].
 
 # Ambiguity, diverging interpretations or multi-dimensional forms
 
