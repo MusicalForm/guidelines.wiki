@@ -6,13 +6,20 @@ title: TiLiA
 
 As our main annotation tool, we use the TimeLineAnnotator (aka. TiLiA). For each piece in the corpus, a .tla file will be provided, which includes a recording aligned with a score element (musicXML), a complete beat grid, and an empty hierarchy timeline for creating the form analysis. 
 
-The newest version of the TiLiA app can be downloaded [here](https://tilia-ad98d.web.app/downloads) or [built from source](https://github.com/TimeLineAnnotator/desktop?tab=readme-ov-file#build-from-source) using [PyInstaller](https://pyinstaller.org/en/stable/). 
+The newest version of the TiLiA app can be downloaded [here](https://tilia-ad98d.web.app/downloads) or [built from source](https://github.com/TimeLineAnnotator/desktop?tab=readme-ov-file#build-from-source) using [PyInstaller](https://pyinstaller.org/en/stable/). Please reference the [installation guide](https://tilia-app.com/help/installation/) to troubleshoot common installation issues, such as safety settings blocking installation.
 
-Basic information about how to install and use TiLiA can be found at
+Basic information about how to install and use TiLiA can be found at:
 
 * [TiLiA Website](https://tilia-ad98d.web.app/help)
 * [TiLiA Youtube Channel](https://www.youtube.com/@tilia-app)
 * [TiLiA GitHub](https://github.com/TimeLineAnnotator/desktop)
+
+**Miscellaneous Workflow Tips:**
+* Make sure that the file is saved in a non-temporary folder (e.g. somewhere under "Desktop" or "Documents")
+* The saved .tla files cannot be opened by simply clicking on them. This means you always have to open the app first and then the file from the app.
+* Save your file regularly to avoid losing progress. You may also track changes via git to better remedy file corruption.
+* If the app crashes while you have not saved for a long time, you can check whether a file has been saved in the ‘Autosaves’ folder (File => Open Autosaves Folder => Copy path; then File => Open => Select path to Autosaves folder and open the last saved version)
+* Depending on what you find easier for the music, you may either proceed from larger sections to smaller ones in a top-down way (=> create child, then split the child, shortcut: s), or identify small formal units and group them from the bottom upwards (shortcut: g).
 
 # For curators
 
