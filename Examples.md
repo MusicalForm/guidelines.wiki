@@ -1,3 +1,6 @@
+---
+title: Examples
+---
 
 # J.S. Bach – Sarabande from BWV 1007
 

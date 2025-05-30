@@ -1,3 +1,7 @@
+---
+title: Syntax
+---
+
 In TiLiA, each element in a hierarchy timeline can be given a label. The use of labels should follow a syntax, which extends that of Gotham and Ireland (2019) in several important ways:
 
 * In annotation via MuseScore, a typical first label of a sonata form movement can look like this:

@@ -1,3 +1,7 @@
+---
+title: TiLiA
+---
+
 As our main annotation tool, we use the TimeLineAnnotator (aka. TiLiA). For each piece in the corpus, a .tla file will be provided, which includes a recording aligned with a score element (musicXML), a complete beat grid, and an empty hierarchy timeline for creating the form analysis. 
 
 The newest version of the TiLiA app can be downloaded [here](https://tilia-ad98d.web.app/downloads) or [built from source](https://github.com/TimeLineAnnotator/desktop?tab=readme-ov-file#build-from-source) using [PyInstaller](https://pyinstaller.org/en/stable/). 

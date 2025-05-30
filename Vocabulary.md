@@ -1,3 +1,7 @@
+---
+title: Vocabulary
+---
+
 The vocabulary of formal concepts referrering to formal functions is being ordered according to their position in the formal hierarchy: from piece level down to the subthematic level. In addition, concepts referring to formal types is being introduced here.
 
 

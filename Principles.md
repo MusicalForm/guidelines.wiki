@@ -1,3 +1,7 @@
+---
+title: Principles
+---
+
 This section uses Frédéric Chopin: Mazurka in A-flat major, op. 24, 3 (1835) to explain the use of TiLiA for creating form annotations.
 
 # TiLiA Layout
