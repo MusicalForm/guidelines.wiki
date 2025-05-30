@@ -6,7 +6,7 @@ This section uses Frédéric Chopin: Mazurka in A-flat major, op. 24, 3 (1835) (
 
 # TiLiA Layout
 
-![Chopin_Overview](https://github.com/user-attachments/assets/db9e1001-f3f2-4b8a-8ce2-df059e1a803f)
+![Chopin_Overview](figs/Chopin_Overview.png)
 
 Each TiLiA File is made up of the following timeline elements:
 * A free [audio recording](https://imslp.org/wiki/Special:ReverseLookup/477313) of the piece, imported locally
@@ -27,7 +27,7 @@ _Every hierarchical form analysis must have a top level, spanning across the ent
 
 This analysis looks complete on the surface, but is missing the unifying label:
 
-![Chopin_no_top](https://github.com/user-attachments/assets/97e7eaa4-c9a6-4378-8232-58c5b19ca4a0)
+![Chopin_no_top](figs/Chopin_no_top.png)
 
 These segments should be grouped up one more time, as above.
 
@@ -44,7 +44,7 @@ _The lowest level of the hierarchy should correspond to _individual musical idea
 
 Most pieces in the pilot corpus can be well described with Caplin-esque terms as the ones mentioned. In this Mazurka, the entire A section is a sentence with two continuation phrases.
 
-![grafik](https://github.com/user-attachments/assets/95720809-36fa-48bd-987e-75939ae17090)
+![Chopin_A](figs/Chopin_A.png)
 
 ## Rule: Consistent labeling 
 
