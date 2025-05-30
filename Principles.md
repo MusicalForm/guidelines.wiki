@@ -22,7 +22,7 @@ Each TiLiA File is made up of the following timeline elements:
 
 The hierarchy timeline is the most important part of the analysis, as it represents the relationships between different timespans of the music. The following is a minimal ruleset that ensures consistency between annotations.
 
-## Rule: Top-Level for the entire piece
+## The principle of having a top level ("root") spanning the entire piece
 
 _Every hierarchical form analysis must have a top level, spanning across the entire annotated section uninterrupted._
 
@@ -40,7 +40,7 @@ Labeling of the top level: The part before the pipe symbol may be used to identi
 * `track04|strophic` - The fourth track in a rock album, which happens to be written in a strophic form (no chorus).
 * `exp|continuous` - here the analysis only deals with the exposition section of a movement, so that is the head level. The exposition is continuous because it does not have a medial caesura or clear secondary theme zone.
 
-## Rule: Bottom-Level for ideas/sub-phrases...
+## The principle of locating ideas/sub-phrases at the bottom level
 
 _The lowest level of the hierarchy should correspond to _individual musical ideas_. For example in a Caplinian Style: `bi` (basic idea), `ci` (contrasting idea), `cad` (cadential), `mod` (model of a sequence), etc... _
 
@@ -48,7 +48,7 @@ Most pieces in the pilot corpus can be well described with Caplin-esque terms as
 
 ![Chopin_A](figs/Chopin_A.png)
 
-## Rule: Consistent labeling 
+## The principle of consistent labeling 
 
 _Labeling should be consistent and follow the label [syntax](https://musicalform.github.io/guidelines/wiki/Syntax.html) and [vocabulary](https://musicalform.github.io/guidelines/Vocabulary.html)._
 
