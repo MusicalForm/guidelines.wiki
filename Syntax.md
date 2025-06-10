@@ -34,7 +34,7 @@ When using TiLiA, it is not necessary to specify the position within the hierarc
 
 # Types and functions
 
-Our standard distinguishes between formal functions and types (Caplin, 1998). Realisations of formal functions, such as periods and sentences, are appended to the relevant token using a pipe symbol (`|`). The label component `0: mvt1|sonata.type1` is to be read as ‘first movement, realised as sonata form type 1’, while the component `3: theme|sent` tells us that the theme within the 1st zone is realized as a Caplinian sentence.
+Our standard distinguishes between formal functions and types (Caplin, 1998). Realisations of formal functions (on any hierarchical leve) are appended to the relevant token using a pipe symbol (`|`). For instance, the label component `0: mvt1|sonata.type1` is to be read as ‘first movement, realized as sonata form type 1’, while the component `3: theme|sent` tells us that the theme within the 1st zone is realized as a Caplinian (or Schoenbergian) sentence.
 
 TiLiA does have fields for types and function, but for now we recommend writing them into the "label" field in the inspector.
 
