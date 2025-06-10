@@ -16,7 +16,7 @@ title: Examples
 
 This example presents two different interpretations of this Suite movement's first section. Whereas the second one,
 labeled as "Alternative", uses our standard vocabulary, the first one is an experimental attempt to using the term 
-`Fortspinnungstypes`, a staple in German-speaking Baroque theory. Here, the traditional three-part structure 
+`Fortspinnungstypus`, a staple in German-speaking Baroque theory. Here, the traditional three-part structure 
 (Initiale, Fortspinnung, Kadenz; i.e. "beginning", "continuation", "cadential") has been hierarchised into a 
 `pres` + `cont` where the middle of the whole (Fortspinnung) is the beginning of the continuation and the `cad` is the
 ending of both the `cont` and the whole. This conceptualisation makes this type recognizable as a subtype of `sent`.
