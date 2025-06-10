@@ -30,7 +30,7 @@ The syntax can be applied on different annotation apps, though some aspects diff
 
 `0: mvt1|sonata.type1, 1: exp, 2: 1st zone, 3: theme|sent, 4: pres, 5: bi`
 
-When Using TiLiA, the position within the hierarchical structure does not have to be specified by an integer, since it is captured within the hierarchy timeline. One would simply write `mvt1|sonata.type1` in the highest component. However, we still reference the integer levels in this guide in order to make the underlying logic clear.
+When using TiLiA, it is not necessary to specify the position within the hierarchical structure by an integer, since it is captured within the hierarchy timeline. One would simply write `mvt1|sonata.type1` in the highest component. However, we still reference the integer levels in this guide in order to make the underlying logic clear.
 
 # Types and functions
 
