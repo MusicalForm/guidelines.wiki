@@ -20,4 +20,4 @@ functional reinterpretation of entire units based on later events; (b) the idea 
 
 The ways in which features (1) to (5) are analyzed depends on style-specific realizations of other structural domains (such as harmony, tonality, voice-leading, texture, instrumentation/timbre etc.) which may be understood as **interfaces with musical form**.
 
-* What is not form?
+Negative definitions of form: While it is certainly easier to come up with a list of features that, in one way or another, are associated with the concept of musical form, it is more difficult to set form apart from other concepts which may either be close to, or intersect with, the notion of form.
