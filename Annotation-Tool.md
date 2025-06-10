@@ -62,6 +62,35 @@ Instructions are in the [same document over there @ ms3_realtime](https://github
 
 1. If the score contains annotations, you first need to remove them.
 
+### Preparing a repo: Batch alignment
+
+1. Download public domain recordings
+   1. Before anything, rename them so that they can easily be matched with the scores but without
+      removing important identifiers. E.g. for the `bach_solo` repo, the recordings combine the 
+      piece IDs with the original IMSLP filename: `BWV1007_01_Prelude-IMSLP717130-PMLP164349-Casals`.
+   2. If the original files are in WAV format, use that for alignment but add a conversion to MP3
+      to the repo. E.g.:
+   
+          for f in *.wav; do ffmpeg -i "$f" -vn -ac 2 -codec:a libmp3lame -q:a 0 "${f%.wav}.mp3"; done
+2. Make sure that the unfolded notes table match the recordings. E.g., in the case of `bach_solo`
+   suites BWV 1007 and 1008, the two minuets came in two separate scores but in a single audio
+   file following the "minuet 1 da capo". Although in theory it would be conceivable to split the 
+   audio recording, the obvious solution here is to create a unified score which encodes the 
+   repeat structure of the encoding and to create the unfolded notes table from that.
+3. Create a batch CSV file mapping audio to notes TSV files.
+   1. Create a CSV file with the columns "audio" and "notes" containing the respective file 
+         paths. Paths should use `/` separators, not `\`. Relative paths relative to 
+         the repo's top level are advisable.
+   2. For controlling the output file names, an optional "name" column can be added.
+3. Align
+   1. `ms3_realtime` approach (preferred)
+      1. Output CSV files for TiLiA import directly (`-tla` option).
+      2. Commit to the respective subfolder under `alignments`.
+   2. `beat_this` approach (requires `torch` which can take time to set up)
+      1. Use [beat_this](https://github.com/CPJKU/beat_this/) to create one `.beats` file per recording
+      2. Use the `beats2measuregrid.py` script to convert the files to TiLiA's CSV format.
+4. Create TiLiA files manually.
+
 ### Re-align an existing TiLiA analyses
 
 1. What you need:
