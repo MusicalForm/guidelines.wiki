@@ -44,11 +44,12 @@ For easier annotation, we have implemented a series of abbreviations for the mos
 
 # Material content and repetition
 
-Despite the standard’s focus on form, we allow for the annotation of material content and its use. For the repetition of materials we propose marking
-_adjacent_ repetitions with an exclamation mark (!) appended to the relevant token. The number of exclamation marks stands for the number of adjacent repetitions (for instance, 5: bi!! for the second adjacent repetition of a basic idea). An asterisk
-appended to any label indicates that the re-occurrence of the relevant function is partial. Distant repeats can be annotated using square brackets indicating the material that is repeated. For instance, `3: 2nd zone, 4: 2nd [1st*]` would indicate a partial repeat of 1st-theme material in the secondary-theme zone, characteristic of the so-called monothematic expositions.
+Despite the standard’s focus on form, we allow for the annotation of material content and its use. 
+* For the repetition of materials we propose marking _adjacent_ repetitions with an exclamation mark (!) appended to the relevant token. The number of exclamation marks stands for the number of adjacent repetitions (for instance, 5: bi!! for the second adjacent repetition of a basic idea).
+* An asterisk appended to any label indicates that the re-occurrence of the relevant function is _partial_. 
+* _Distant repeats_ can be annotated using square brackets indicating the material that is repeated. For instance, `3: 2nd zone, 4: 2nd [1st*]` would indicate a partial repeat of 1st-theme material in the secondary-theme zone, characteristic of the so-called monothematic exposition.
 
-To avoid ambiguous references, it is possible to assign unique custom names to components that you wish to reference in other places, for example `main_theme: theme|sent `, means that we call this theme (realised as a sentence) "main_theme", so if we later write `coda [main_theme]` it is clear that the coda is repeating that particular theme, not another.
+To avoid ambiguous references, it is possible to assign unique custom names to components that you wish to reference in other places, for example `main_theme: theme|sent `, means that we call this theme (realized as a sentence) "main_theme", so if we later write `coda [main_theme]` it is clear that the coda is repeating that particular theme, not another.
 
 # Formal transformation
 
