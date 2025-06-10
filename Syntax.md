@@ -26,7 +26,7 @@ In TiLiA, each element in a hierarchy timeline should be given a label. The use 
 
 # Hierarchical Levels
 
-The syntax can be applied on different annotation apps, though some aspects differ in usuage. In annotation in MuseScore, a typical first label of a sonata form movement can look like this:
+The syntax can be applied on different annotation apps, though some aspects differ in usuage. In annotation in MuseScore, a typical first label of a sonata-form movement can look like this:
 
 `0: mvt1|sonata.type1, 1: exp, 2: 1st zone, 3: theme|sent, 4: pres, 5: bi`
 
