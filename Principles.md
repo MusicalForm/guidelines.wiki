@@ -42,7 +42,7 @@ Labeling of the top level: The part before the pipe symbol may be used to identi
 
 ## The principle of locating ideas/sub-phrases at the bottom level
 
-_The lowest level of the hierarchy should correspond to _individual musical ideas_. For example in a Caplinian Style: `bi` (basic idea), `ci` (contrasting idea), `cad` (cadential), `mod` (model of a sequence), etc... _
+_The lowest level of the hierarchy should correspond to _individual musical ideas_. For example in a Caplinian Style: `bi` (basic idea), `ci` (contrasting idea), `cad` (cadential), `mod` (model of a sequence), etc..._
 
 Most pieces in the pilot corpus can be well described with Caplin-esque terms as the ones mentioned. In this Mazurka, the entire A section is a sentence with two continuation phrases.
 
@@ -59,3 +59,8 @@ It must be understood that labels such as `bi` are related only to their local c
 `x: theme|sent`
 
 In the example, the segment arbitrarily named `x`, which is originally a part of the presentation phrase, has been reused as part of the cadential idea. 
+
+## The principle of giving feedback
+
+Completing the annotations is just one of two important goals of this pilot round, the other is to identify and improve the limitations of our current annotation system. If you encounter issues with the vocabulary, syntax or tool, please document it. For example, if you can’t express something important within the current framework or have trouble choosing an appropriate label. You can start a discussion or open an issue directly in the [annotation_pilot GitHub repository](https://github.com/MusicalForm/annotation_pilot). Your feedback is essential to refining the system.
+
