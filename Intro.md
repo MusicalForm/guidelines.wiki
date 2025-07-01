@@ -4,7 +4,7 @@ title: Intro
 
 Before starting to annotate musical forms, it is useful to familiarize oneself with a working definition of form. Although there is no universally shared understanding of musical form, we wish to propose a working definition that contains typical components of form:
 
-(1) **Segmentation**: The auditory stream of events is usually subdivided (or grouped) into larger chunks of events. Segmentation may be based on a variety of factors such as gestalt principles or closing patterns such as cadences. Furthermore, adjacent groups may be disjunct or conjunct to each other (phrase overlap).
+(1) **Segmentation**: The auditory stream of events is usually subdivided (or grouped) into larger chunks of events. Segmentation may be based on a variety of factors such as gestalt principles or closing patterns (e.g., cadences). Furthermore, adjacent groups may be disjunct or conjunct to each other (phrase overlap).
 
 (2) **Hierarchy**: Groups of events can be combined into ever larger groups, thus creating hierarchical relationships between them.
 
