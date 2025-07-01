@@ -10,7 +10,7 @@ Before starting to annotate musical forms, it is useful to familiarize oneself w
 
 (3) **Functionality**: Groups do not only occur at a certain temporal position within the overall structure; they can also express their form-functionality (i.e., their temporal qualities) through their _intrinsic_ features (see below: interfaces with musical form). They may project a sense of beginning, middle, or end at different hierarchical levels. The formal function conveyed by a group may or may not coincide with the group's temporal position. For instance, a larger formal unit may start with a cadential pattern (hence an ending function) or with a sequence (hence a middle function).
 
-(4) **Repetition structure**: Groups may be repetitions or variations of other groups, or they express a contrast to other groups.
+(4) **Repetition structure**: Groups may be _repetitions_ or _variations_ of other groups, or they express a _contrast_ to other groups.
 
 (5) **Formal templates**: the ordering of groups as well as the functionalities they express may be such that typical patterns emerge which we refer to as formal templates or designs (e.g., minuet form, rondo form, sonata form, etc.). Formal designs may also be the result of the combination of two (or more) formal types (e.g., a theme combining elements from a "sentence" and a "period"); this is known as hybrid form.
 
