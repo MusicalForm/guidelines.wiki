@@ -14,7 +14,7 @@ title: Examples
 
 ![First eight bars of IV. Sarabande from BWV 1007 with two alternative readings.](figs/BWV1007_04_Sarabande.png){#fig-sarabande}
 
-This example presents two different analtical interpretations of this Suite movement's first section. Whereas the second one,
+This example presents two different analytical interpretations of this Suite movement's first section. Whereas the second one,
 labeled as "Alternative", uses our standard vocabulary, the first one is an experimental attempt to using the term 
 `Fortspinnungstypus`, a staple in German-speaking Baroque theory. Here, the traditional three-part structure 
 (Initiale, Fortspinnung, Kadenz; i.e. "beginning", "continuation", "cadential") has been hierarchised into a 
