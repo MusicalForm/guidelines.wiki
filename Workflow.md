@@ -38,6 +38,7 @@ For a very brief reference of the commands you need to know, see the [Quick Git 
 from the DCML corpus initiative, a predecessor of the current project on Musical Form.
 This reference contains a small collection of useful config options for your local git installation 
 which can make your life easier.
+If you don't know git, it may serve as a primer but does not replace a more thorough introduction to git.
 
 # Annotating during the pilot project
 
@@ -47,11 +48,11 @@ which can make your life easier.
   * commit incremental changes with meaningful commit messages, 
   * and create a Pull Request (PR) once the analysis is complete.
 
-Before you can start, you need to request access to the [annotation_pilot repo](https://github.com/MusicalForm/annotation_pilot/)
-if you don't have it and clone it to your local machine.
+Before you can start, you need to `git clone git@github.com:MusicalForm/annotation_pilot.git` in order to 
+create a local copy of our [annotation_pilot repo](https://github.com/MusicalForm/annotation_pilot/).
 Cloning the repo recursively 
-(using the command `git clone --recursive git@github.com:MusicalForm/annotation_pilot.git`)
-including the submodules containing the original four corpora is not necessary
+(using the command `git clone --recursive git@github.com:MusicalForm/annotation_pilot.git`).
+i.e., including the submodules containing the original four corpora, is not necessary
 because the TiLiA files, recordings, etc. are included in the pilot repo, submodules remain untouched.
 
 ## What's in this repo?
