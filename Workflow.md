@@ -56,13 +56,54 @@ because the TiLiA files, recordings, etc. are included in the pilot repo, submod
 
 ## What's in this repo?
 
-You'll find a breakdown of what you'll find in the repo in its [README](https://github.com/MusicalForm/annotation_pilot/blob/main/README.md).
+You'll find a breakdown of what's included in the repo in its [README](https://github.com/MusicalForm/annotation_pilot/blob/main/README.md).
 
+## Where to begin?
+
+1. Pick one of pieces assigned to you and create a new branch reflecting the corresponding file name, e.g. `BWV1007_01_Prelude`.
+   Be sure that every new branch is created from an up-to-date main branch (in practice, you `git checkout main` and 
+   `git pull` before creating the new branch).
+2. Open TiLiA and load the corresponding `.tla` file from the `TiLiA` folder. The app will attempt to find the audio file
+   but when it fails, you will see an error message and then be prompted to select the audio file manually.
+   Either way, once you save the file, you should see the respective file path in the `.tla` file change (the file is in
+   JSON format).
+3. You should be seeing the timelines listed under [TiLiA Layout](#sec-tilia_layout).
+   The most important one is the empty hierarchy timeline called `Form`.
+
+## Annotating
+
+1. Create your form components and cadence markers. Save and commit every now and then.
+   * If no key segments are available, create those as well (hierarchy timeline with a single level).
+   * When you end up with two alternative views that you find equally convincing, add a new hierarchy timeline and 
+     encode the alternative for the given segment only.
+   * Whenever useful, add free-text comments to your analytical elements.
+   * Comments not specifically linked with a hierarchy component, e.g. comments on dramaturgical observations, 
+     can be added as markers. 
+2. When problems arise, please let everyone know:
+   * For technical issues with our workflow, [please open an issue](https://github.com/MusicalForm/annotation_pilot/issues) 
+     in the `annotation_pilot` repo.
+   * For anything related to the annotation standard, [please open a discussion](https://github.com/MusicalForm/annotation_pilot/discussions)
+     instead.
+3. When your analysis is done and all commits are pushed, create a Pull Request (PR) in the `annotation_pilot` repo.
+   Add a small summary focusing on any problems you may have encountered. In particular, be verbose about any 
+   segments where you have encoded two alternatives or where you were considering to do so.
 
 
 # For curators
 
 ## Preparing a new TiLiA file for analysis
+
+In terms of files you will need:
+
+* a MusicXML file of the piece in question
+* an unfolded `notes` TSV file as output by the `ms3` parser (`ms3 extract -a -N -u`)
+* a public-domain audio recording or, in its absence, a synthesized rendition of the piece (we avoid YouTube
+  renditions for reasons of data longevity)
+
+In terms of software you'll need:
+
+* TiLiA, obviously
+* [ms3_realtime](https://github.com/johentsch/ms3_realtime/) which includes an installation of the `ms3` parser
 
 ### Aligning a score with an audio recording
 

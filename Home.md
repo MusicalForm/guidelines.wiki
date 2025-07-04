@@ -1,6 +1,11 @@
 This Wiki is a straightforward way to modify most contents of our [guidelines homepage](https://musicalform.github.io/guidelines/).
 However, the preferred way to edit the guidelines is to clone the [guidelines repository](https://github.com/MusicalForm/guidelines)
-with `--recursive` option and edit, preview, build and upload the website using [Quarto](https://quarto.org/) (see below).
+with `--recursive` option and edit, preview, render and upload the website using [Quarto](https://quarto.org/) (see below).
+
+> [!WARNING]
+> Please be careful editing syntactic elements which may be important for rendering the website.
+> In particular, do not modify labels such as `{#sec-tilia_layout}`. The way how the pages are rendered in this 
+> wiki is completely irrelevant, as long as everything is showing correctly on the website.
 
 Pages that **can** be edited here in the wiki are:
 
