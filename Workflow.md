@@ -1,8 +1,8 @@
 ---
-title: TiLiA
+title: Workflow
 ---
 
-# For annotators
+# Preliminaries
 
 ## Installing TiLiA
 As our main annotation tool, we use the TimeLineAnnotator (aka. TiLiA), a GUI for producing and displaying complex annotations with video and audio files. For each piece in the corpus, a .tla file will be provided, which includes a recording aligned with a score element (musicXML), a complete beat grid, and an empty hierarchy timeline for creating the form analysis. 
@@ -18,6 +18,7 @@ Basic information about how to use TiLiA and its different features can be found
 * [TiLiA GitHub](https://github.com/TimeLineAnnotator/desktop)
 
 Miscellaneous Workflow Advice:
+
 * Make sure that the file is saved in a non-temporary folder.
 * The saved .tla files cannot be opened by simply clicking on them. This means you always have to open the app first and then the file from the app.
 * Save your file regularly to avoid losing progress. You are advised to track changes via git to better remedy file corruption.
@@ -25,6 +26,39 @@ Miscellaneous Workflow Advice:
 * Depending on what you find easier for the music, you may either proceed from larger sections to smaller ones in a top-down way (=> create child, then split the child, shortcut: s), or identify small formal units and group them upwards (shortcut: g).
 
 Please refer to the **Principles** page for more detailed guidance on how to use the app in the context of this project.
+
+## Using Git
+
+A good understanding how git works (creating branches, committing & pushing changes, merge request & merge) is necessary
+to collaborate on our decentralised annotation project.
+There is plenty of learning material available online 
+(e.g. [Ry's Tutorial](https://hamwaves.com/collaboration/doc/rypress.com/index.html)) and you can use whatever 
+you prefer. 
+For a very brief reference of the commands you need to know, see the [Quick Git Reference](https://dcmlab.github.io/standards/build/html/git/git.html)
+from the DCML corpus initiative, a predecessor of the current project on Musical Form.
+This reference contains a small collection of useful config options for your local git installation 
+which can make your life easier.
+
+# Annotating during the pilot project
+
+* We are not using OpenProject for workpackage management during the pilot because each annotator has a fixed-size work package predetermined.
+* We provide prepared TiLiA files for the 48 pieces in the pilot corpus. The person who is to annotate one of them will 
+  * create a new branch named after the file, e.g. `BWV1007_01_Prelude`, 
+  * commit incremental changes with meaningful commit messages, 
+  * and create a Pull Request (PR) once the analysis is complete.
+
+Before you can start, you need to request access to the [annotation_pilot repo](https://github.com/MusicalForm/annotation_pilot/)
+if you don't have it and clone it to your local machine.
+Cloning the repo recursively 
+(using the command `git clone --recursive git@github.com:MusicalForm/annotation_pilot.git`)
+including the submodules containing the original four corpora is not necessary
+because the TiLiA files, recordings, etc. are included in the pilot repo, submodules remain untouched.
+
+## What's in this repo?
+
+You'll find a breakdown of what you'll find in the repo in its [README](https://github.com/MusicalForm/annotation_pilot/blob/main/README.md).
+
+
 
 # For curators
 
