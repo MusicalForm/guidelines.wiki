@@ -50,7 +50,7 @@ Most pieces in the pilot corpus can be well described with Caplin-esque terms as
 
 ## The principle of consistent labeling 
 
-_Labeling should be consistent and follow the label [syntax](Syntax.md) and [vocabulary](Vocabulary.md)._
+_Labeling should be consistent and follow the label [vocabulary](../Vocabulary.ipynb) and [syntax](Syntax.md)._
 
 The figure above also illustrates the labeling syntax. The logic introduced at the highest level, where one label indicates the function of the segment, and the other the type that it has been realized as, is followed through to the bottom.
 
