@@ -1,3 +1,28 @@
-Welcome to the annotation_pilot wiki!
+This Wiki is a straightforward way to modify most contents of our [guidelines homepage](https://musicalform.github.io/guidelines/).
+However, the preferred way to edit the guidelines is to clone the [guidelines repository](https://github.com/MusicalForm/guidelines)
+with `--recursive` option and edit, preview, build and upload the website using [Quarto](https://quarto.org/) (see below).
 
-Code to create TOC of Wiki pages: https://github.com/DCMLab/WikiTableOfContents
+Pages that **can** be edited here in the wiki are:
+
+* [Intro](Intro.md): What is form? A working definition
+* [Workflow](Workflow.md): Learn about the annotation tool
+* [Principles](Principles.md): Basic rules that should always hold
+* [Syntax](Syntax.md): Syntactic rules of how labels can be combined, enhanced, and specified
+* [Examples](Examples.md): Example analysis and discussions thereof
+
+
+Pages that **cannot** be edited here (only in the [guidelines repo](https://github.com/MusicalForm/guidelines)) are:
+
+* **index.qmd**: Start page called "Home" on the website.
+* **Vocabulary.ipynb**: Collection and explanation of possible form annotation labels (the notebook renders a CSV export of [this spreadsheet](https://cloud.bruckneruni.at/index.php/s/awFF9yZE3reSxoG))
+* **about.qmd**: About the form project
+
+# Markdown syntax
+
+The website is rendered using [Quarto](https://quarto.org/). 
+Please refer to its [Markdown documentation](https://quarto.org/docs/authoring/markdown-basics.html) to learn about 
+its extended Markdown syntax.
+Github uses its own Markdown flavour and will not correctly render some of the Quarto syntax.
+This does not matter: What matters is that things are correctly rendered on the website.
+
+
