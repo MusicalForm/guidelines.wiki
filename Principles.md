@@ -2,7 +2,7 @@
 title: Principles
 ---
 
-This section uses Frédéric Chopin: Mazurka in A-flat major, op. 24, 3 (1835) (see: [Examples](https://musicalform.github.io/guidelines/wiki/Examples.html)) to explain the use of TiLiA for creating form annotations.
+This section uses Frédéric Chopin: Mazurka in A-flat major, op. 24, 3 (1835) (see: [Examples](Examples.md)) to explain the use of TiLiA for creating form annotations.
 
 # TiLiA Layout
 
@@ -50,7 +50,7 @@ Most pieces in the pilot corpus can be well described with Caplin-esque terms as
 
 ## The principle of consistent labeling 
 
-_Labeling should be consistent and follow the label [syntax](https://musicalform.github.io/guidelines/wiki/Syntax.html) and [vocabulary](https://musicalform.github.io/guidelines/Vocabulary.html)._
+_Labeling should be consistent and follow the label [syntax](Syntax.md) and [vocabulary](Vocabulary.md)._
 
 The figure above also illustrates the labeling syntax. The logic introduced at the highest level, where one label indicates the function of the segment, and the other the type that it has been realized as, is followed through to the bottom.
 
