@@ -33,7 +33,13 @@ the `'` in the interest of reinforcing the sense of separation between measure 2
 On a minor note, the `cad` has been split on the lowest level to indicate the rhythmic-harmonic acceleration towards
 the cadence but no labels have been applied.
 
-# F. Schubert - Dance in D major, D. 790, no. 3
+# F. Schubert - German Dance in D major, D. 790, no. 3
+
+This piece exhibits a number of typical features of a dance movement: It is 16 bars long and structured into two main groups of 8 bars. Each of these groups can be further subdivided into groups of 4 bars, which can themselves be segmented into 2-bar units, or even 1-bar units with unique musical material. The subdivision of the piece is thus hierarchical and exhaustive. 
+
+This reveals two important general features of musical form: (1) exhaustive segmentation or grouping and (2) the hierarchical ordering of segments. Since
+the segments also exhibit simple subdivisions of larger units, such as 8+8 or 4+4 (with upbeats stealing time from previous segments), and bear implications for hypermetrical accentuation, such as a strong accent at the first beats of odd-numbered bars, this entails another main feature of
+musical form: (3) metric-rhythmical organisation of segments.
 
 
 
