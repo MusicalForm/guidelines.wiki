@@ -44,6 +44,7 @@ bars 3–4, 7–8, and 15–16 each convey a sense of ending by using a melodic-
 
 The repetition structure of musical material in this movement is interesting: it may be described in terms of (in)exact as well as proximate or distant relations between the material of segments. Note, for instance, that bb. 1–2 and bb. 5–6 establish exact repetition, bb. 9–10 and bb. 11–12 exhibit inexact (sequential) proximate repetition, whereas the final four bars of the Schubert dance constitute a distant repetition of the opening bars, but the way this return is realized cannot readily be labelled as a repetition, as it is only loosely based on bb. 1–4 and b. 9. The latter repetition constitutes the end rhyme of the dance's bipartite design.
 
+One particular encoding challenge is the most fitting analysis of bar 13, which has a double function: it acts as both the ending of the sequential pattern (governing bb. 9--12) and the initial event of the subsequent cadential progression.
 
 # J. Haydn - Sonata in ...., Hob. XVI: ... Menuet and Trio
 
