@@ -37,10 +37,12 @@ the cadence but no labels have been applied.
 
 This piece exhibits a number of typical features of a dance movement: It is 16 bars long and displays a clear binary structure, with two groups of 8 bars, each. Each of these groups can be further subdivided into groups of 4 bars, which can themselves be segmented into 2-bar units, or even 1-bar units with unique musical material.
 
+The first half stays in the home key throughout and conforms to the theme type of a “period,” with a 4-bar antecedent and a 4-bar consequent. The consequent starts out as a (motivic) repetition of the antecedent, just to end on a stronger cadence (a PAC rather than an IAC).
+
 Each segment expresses its temporal (or functional) suitability within the overarching formal plan through intrinsic characteristics. For instance, in
 bars 3–4, 7–8, and 15–16 each convey a sense of ending by using a melodic-harmonic closing schema, the (imperfect or perfect authentic) cadence. Note, however, that each of the two 8-bar halves begins in itself as if being “in the middle” of something. At the very beginning, the piece opens up on an off-tonic harmony, withholding the tonic and key of D major at first, thus imparting a sense of “beginning in the middle.”
 
-Dividing the first 8-bar segment, bb. 1–4 and bb. 5–8 relate to each other as the “antecedent” and “consequent” phrases of a well-known theme type, the “period.” The consequent starts out as a (motivic) repetition of the antecedent, just to end on a stronger cadence. This introduces another important component of form: (5) the repetition structure of musical material, which may be described in terms of (in)exact as well as proximate or distant relations between the material of segments. Note, for instance, that bb. 1–2 and bb. 5–6 establish exact repetition, bb. 9–10 and bb. 11–12 exhibit inexact (sequential) proximate repetition, whereas the final four bars of the Schubert dance constitute a distant repetition of the opening bars, but the way this return is realized cannot readily be labelled as a repetition, as it is only loosely based on bb. 1–4 and b. 9.
+The repetition structure of musical material in this movement is interesting: it may be described in terms of (in)exact as well as proximate or distant relations between the material of segments. Note, for instance, that bb. 1–2 and bb. 5–6 establish exact repetition, bb. 9–10 and bb. 11–12 exhibit inexact (sequential) proximate repetition, whereas the final four bars of the Schubert dance constitute a distant repetition of the opening bars, but the way this return is realized cannot readily be labelled as a repetition, as it is only loosely based on bb. 1–4 and b. 9.
 
 
 
