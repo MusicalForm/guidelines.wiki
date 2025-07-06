@@ -35,7 +35,7 @@ the cadence but no labels have been applied.
 
 # F. Schubert - German Dance in D major, D. 790, no. 3
 
-This piece exhibits a number of typical features of a dance movement: It is 16 bars long and structured into two main groups of 8 bars. Each of these groups can be further subdivided into groups of 4 bars, which can themselves be segmented into 2-bar units, or even 1-bar units with unique musical material. The subdivision of the piece is thus hierarchical and exhaustive.
+This piece exhibits a number of typical features of a dance movement: It is 16 bars long and displays a clear binary structure, with two groups of 8 bars, each. Each of these groups can be further subdivided into groups of 4 bars, which can themselves be segmented into 2-bar units, or even 1-bar units with unique musical material.
 
 Each segment expresses its temporal (or functional) suitability within the overarching formal plan through intrinsic characteristics. For instance, in
 bars 3–4, 7–8, and 15–16 each convey a sense of ending by using a melodic-harmonic closing schema, the (imperfect or perfect authentic) cadence. Note, however, that each of the two 8-bar halves begins in itself as if being “in the middle” of something. At the very beginning, the piece opens up on an off-tonic harmony, withholding the tonic and key of D major at first, thus imparting a sense of “beginning in the middle.”
