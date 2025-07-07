@@ -35,7 +35,7 @@ the cadence but no labels have been applied.
 
 # F. Schubert - German Dance in D major, D. 790, no. 3
 
-This piece exhibits a number of typical features of a dance movement: It is 16 bars long and displays a clear binary structure, with two groups of 8 bars, each. Each of these groups can be further subdivided into groups of 4 bars, which can themselves be segmented into 2-bar units, or even 1-bar units with unique musical material.
+This piece exhibits a number of typical features of a dance movement: Its 16 bars display a clear binary structure, with equal subdivision into two groups of 8 bars each. Each of these groups can be further subdivided into groups of 4 bars, which can themselves be segmented into 2-bar units, or even 1-bar units with unique musical material.
 
 The first half stays in the home key throughout and conforms to the theme type of a “period,” with a 4-bar antecedent and a 4-bar consequent. The consequent starts out as a (motivic) repetition of the antecedent, just to end on a stronger cadence (a PAC rather than an IAC).
 
