@@ -47,5 +47,5 @@ One particular challenge is the most fitting encoding of bar 13, which fulfils a
 
 Throughout this dance movement, Schubert plays a sophisticated game on motivic allusion and ambiguous grouping.
 
-# J. Haydn - Sonata in ...., Hob. XVI: ... Menuet and Trio
+# J. Haydn - Sonata in G major, Hob. XVI:6, Menuet and Trio
 
