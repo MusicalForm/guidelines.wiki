@@ -4,8 +4,10 @@ title: Examples
 
 # F. Chopin - Mazurka in A-flat major, op. 24, no. 3
 
-* TiLiA file: [chopin_24-3_example.tla](https://github.com/MusicalForm/annotation_pilot/blob/chopin_model/chopin_model/chopin_24-3_example.tla) (`chopin_model` branch)
+* TiLiA file: [chopin_24-3_example.tla](https://github.com/MusicalForm/annotation_pilot/blob/main/TiLiA/BI89-3op24-3.tla)
 * [Recording](https://github.com/MusicalForm/annotation_pilot/blob/chopin_model/chopin_model/Chopin_-_Mazurka_No._16_in_A-flat_major%2C_Op._24_No._3_(Edward_Neeman).flac.mp3) in the same folder (by Edward Neeman, downloaded from [IMSLP](https://imslp.org/wiki/Special:ReverseLookup/477313))
+
+[![Example analysis](figs/BI89-3op24-3.png)](figs/BI89-3op24-3.png){#fig-chopin_example}
 
 
 # J.S. Bach – Sarabande from BWV 1007
