@@ -44,7 +44,7 @@ If you don't know git, it may serve as a primer but does not replace a more thor
 
 * We are not using OpenProject for workpackage management during the pilot because each annotator has a fixed-size work package predetermined.
 * We provide prepared TiLiA files for the 48 pieces in the pilot corpus. The person who is to annotate one of them will 
-  * create a new branch named after the file, e.g. `BWV1007_01_Prelude`, 
+  * create a new branch named after the file and your initials, e.g. `BWV1007_01_Prelude_jh`, 
   * commit incremental changes with meaningful commit messages, 
   * and create a Pull Request (PR) (including a screenshot) once the analysis is complete.
 
@@ -61,7 +61,8 @@ You'll find a breakdown of what's included in the repo in its [README](https://g
 
 ## Where to begin?
 
-1. Pick one of pieces assigned to you and create a new branch reflecting the corresponding file name, e.g. `BWV1007_01_Prelude`.
+1. Pick one of pieces assigned to you and create a new branch reflecting the corresponding file name, followed by your initials, 
+   e.g. `BWV1007_01_Prelude_jh` (to avoid name conflicts for doubly assigned pieces).
    Be sure that every new branch is created from an up-to-date main branch (in practice, you `git checkout main` and 
    `git pull` before creating the new branch).
 2. Open TiLiA and load the corresponding `.tla` file from the `TiLiA` folder. The app will attempt to find the audio file
