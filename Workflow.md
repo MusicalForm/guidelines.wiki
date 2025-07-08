@@ -46,7 +46,7 @@ If you don't know git, it may serve as a primer but does not replace a more thor
 * We provide prepared TiLiA files for the 48 pieces in the pilot corpus. The person who is to annotate one of them will 
   * create a new branch named after the file, e.g. `BWV1007_01_Prelude`, 
   * commit incremental changes with meaningful commit messages, 
-  * and create a Pull Request (PR) once the analysis is complete.
+  * and create a Pull Request (PR) (including a screenshot) once the analysis is complete.
 
 Before you can start, you need to `git clone git@github.com:MusicalForm/annotation_pilot.git` in order to 
 create a local copy of our [annotation_pilot repo](https://github.com/MusicalForm/annotation_pilot/).
@@ -86,6 +86,7 @@ You'll find a breakdown of what's included in the repo in its [README](https://g
    * For anything related to the annotation standard, [please open a discussion](https://github.com/MusicalForm/annotation_pilot/discussions)
      instead.
 3. When your analysis is done and all commits are pushed, create a Pull Request (PR) in the `annotation_pilot` repo.
+   Please paste a screenshot of the analysis in the PR description in order to facilitate later discussions.
    Add a small summary focusing on any problems you may have encountered. In particular, be verbose about any 
    segments where you have encoded two alternatives or where you were considering to do so.
 
