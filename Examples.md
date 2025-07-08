@@ -10,9 +10,9 @@ title: Examples
 
 # J.S. Bach – Sarabande from BWV 1007
 
-* TiLiA file: [TiLiA/BWV1007_04_Sarabande.tla](https://github.com/MusicalForm/annotation_pilot/blob/bach_model/TiLiA/BWV1007_04_Sarabande.tla) (`bach_model` branch)
+* TiLiA file: [TiLiA/BWV1007_04_Sarabande.tla](https://github.com/MusicalForm/annotation_pilot/blob/main/TiLiA/BWV1007_04_Sarabande.tla)
 
-![First eight bars of IV. Sarabande from BWV 1007 with two alternative readings.](figs/BWV1007_04_Sarabande.png){#fig-sarabande}
+![Example analysis](figs/BWV1007_04_Sarabande.png){#fig-bach_example}
 
 This example presents two different analytical interpretations of this Suite movement's first section. Whereas the second one,
 labeled as "Alternative", uses our standard vocabulary, the first one is an experimental attempt to using the term 
@@ -35,6 +35,10 @@ the cadence but no labels have been applied.
 
 # F. Schubert - German Dance in D major, D. 790, no. 3
 
+* TiLiA file: [TiLiA/D790ländler03.tla](https://github.com/MusicalForm/annotation_pilot/blob/main/TiLiA/D790ländler03.tla)
+
+![Example analysis](figs/D790ländler03.png){#fig-schubert_example}
+
 This piece exhibits a number of typical features of a dance movement: Its 16 bars display a clear binary structure, with equal subdivision into two groups. Each of these 8-bar groups can be further subdivided into groups of 4 bars, which can themselves be segmented into 2-bar units, or even 1-bar units with unique musical material.
 
 The first half stays in the home key throughout and conforms to the theme type of a “period,” with a 4-bar antecedent and a 4-bar consequent. The consequent starts out as a (motivic) repetition of the antecedent, just to end on a stronger cadence (a PAC rather than an IAC). The second half is launched with a sequential progression (6/5 -> 4/2; bb. 9-12), using a 2-bar “model” consisting of a variant of the movement's second bar prefaced by a newly composed bar. One particular challenge is the most fitting encoding of bar 13, which fulfils a double function: it acts both as the ending of the sequential pattern and the initial event of the subsequent cadential progression.
@@ -47,3 +51,6 @@ Note that throughout this dance movement, Schubert plays a sophisticated game on
 
 # J. Haydn - Sonata in G major, Hob. XVI:6, Menuet and Trio
 
+* TiLiA file: [TiLiA/Haydn_Sonata_Hob.XVI-6-Menuet.tla](https://github.com/MusicalForm/annotation_pilot/blob/main/TiLiA/Haydn_Sonata_Hob.XVI-6-Menuet.tla)
+
+![Example analysis](figs/Haydn_Sonata_Hob.XVI-6-Menuet.png){#fig-haydn_example}
