@@ -37,7 +37,7 @@ the cadence but no labels have been applied.
 
 * TiLiA file: [TiLiA/D790ländler03.tla](https://github.com/MusicalForm/annotation_pilot/blob/main/TiLiA/D790ländler03.tla)
 
-![Example analysis](figs/D790ländler03.png){#fig-schubert_example}
+![Example analysis](figs/D790landler03.png){#fig-schubert_example}
 
 This piece exhibits a number of typical features of a dance movement: Its 16 bars display a clear binary structure, with equal subdivision into two groups. Each of these 8-bar groups can be further subdivided into groups of 4 bars, which can themselves be segmented into 2-bar units, or even 1-bar units with unique musical material.
 
