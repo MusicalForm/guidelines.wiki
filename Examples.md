@@ -12,7 +12,7 @@ title: Examples
 
 * TiLiA file: [TiLiA/BWV1007_04_Sarabande.tla](https://github.com/MusicalForm/annotation_pilot/blob/main/TiLiA/BWV1007_04_Sarabande.tla)
 
-![Example analysis](figs/BWV1007_04_Sarabande.png){#fig-bach_example}
+[![Example analysis](figs/BWV1007_04_Sarabande.png)](figs/BWV1007_04_Sarabande.png){#fig-bach_example}
 
 This example presents two different analytical interpretations of this Suite movement's first section. Whereas the second one,
 labeled as "Alternative", uses our standard vocabulary, the first one is an experimental attempt to using the term 
@@ -37,7 +37,7 @@ the cadence but no labels have been applied.
 
 * TiLiA file: [TiLiA/D790ländler03.tla](https://github.com/MusicalForm/annotation_pilot/blob/main/TiLiA/D790ländler03.tla)
 
-![Example analysis](figs/D790landler03.png){#fig-schubert_example}
+[![Example analysis](figs/D790landler03.png)](figs/D790landler03.png){#fig-schubert_example}
 
 This piece exhibits a number of typical features of a dance movement: Its 16 bars display a clear binary structure, with equal subdivision into two groups. Each of these 8-bar groups can be further subdivided into groups of 4 bars, which can themselves be segmented into 2-bar units, or even 1-bar units with unique musical material.
 
@@ -53,4 +53,4 @@ Note that throughout this dance movement, Schubert plays a sophisticated game on
 
 * TiLiA file: [TiLiA/Haydn_Sonata_Hob.XVI-6-Menuet.tla](https://github.com/MusicalForm/annotation_pilot/blob/main/TiLiA/Haydn_Sonata_Hob.XVI-6-Menuet.tla)
 
-![Example analysis](figs/Haydn_Sonata_Hob.XVI-6-Menuet.png){#fig-haydn_example}
+[![Example analysis](figs/Haydn_Sonata_Hob.XVI-6-Menuet.png)](figs/Haydn_Sonata_Hob.XVI-6-Menuet.png){#fig-haydn_example}
