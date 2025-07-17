@@ -56,3 +56,4 @@ Note that throughout this dance movement, Schubert plays a sophisticated game on
 * TiLiA file: [TiLiA/Haydn_Sonata_Hob.XVI-6-Menuet.tla](https://github.com/MusicalForm/annotation_pilot/blob/main/TiLiA/Haydn_Sonata_Hob.XVI-6-Menuet.tla)
 
 [![Example analysis](figs/Haydn_Sonata_Hob.XVI-6-Menuet.png)](figs/Haydn_Sonata_Hob.XVI-6-Menuet.png){#fig-haydn_example}
+
