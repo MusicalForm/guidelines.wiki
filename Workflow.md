@@ -169,7 +169,7 @@ Instructions are in the [same document over there @ ms3_realtime](https://github
       2. Use the `beats2measuregrid.py` script to convert the files to TiLiA's CSV format.
 4. Create TiLiA files manually.
 
-### Re-align an existing TiLiA file
+## Re-align an existing TiLiA file
 
 This documents what to do in order to re-align the timelines in an existing TiLiA file with a different recording.
 

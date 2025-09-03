@@ -2,6 +2,8 @@
 title: Intro
 ---
 
+# Our conception of musical form
+
 Before starting to annotate musical forms, it is useful to familiarize oneself with a working definition of form. Although there is no universally shared understanding of musical form, we wish to propose a working definition that contains typical components of form:
 
 (1) **Segmentation**: The auditory stream of events is usually subdivided (or grouped) into larger chunks of events. Segmentation may be based on a variety of factors such as gestalt principles or closing patterns (e.g., cadences). Furthermore, adjacent groups may be disjunct or conjunct to each other (phrase overlap).
@@ -21,3 +23,29 @@ functional reinterpretation of entire units based on later events; (b) the idea 
 The ways in which features (1) to (5) are analyzed depends on style-specific realizations of other structural domains (such as harmony, tonality, voice-leading, texture, instrumentation/timbre etc.) which may be understood as **interfaces with musical form**.
 
 **Negative definitions of form**: While it is certainly easier to come up with a list of features that, in one way or another, are associated with the concept of musical form, it is more difficult to set form apart from other concepts which may either be close to, or intersect with, the notion of form. One such related concept is "narrative" unfolding. For example, a piece of music may display the design of a "sonata form", it may consist of functional units (such as themes, presentation phrases, and basic ideas); but whether the piece exemplifies a "per aspera ad astra" narrative trajectory (or some different narrative scheme), is to be considered distinct from the formal outline (with which it may interact, though). However, it is worth mentioning that, given the fluid boundaries of the theoretical concepts we are dealing with, the relationship between these concepts may turn out to be different at the end of our project.
+
+# Annotating musical form
+
+As a fundamental principle we attribute **formal functions** to particular timespans. 
+An annotation label consisting of a single term is interpreted as a formal function (e.g., `cad` for cadential).
+We aspire to design an ontology in which each function can be traced back to either a beginning, middle, or end function.
+
+In addition, we may also attribute a **formal type** to a timespan, separated from the function by a pipe symbol (`|`). 
+For example, we read the label `1st_theme|sent` as "theme, realized as a sentence".
+
+Furthermore, a timespan can be **named**, which is useful for referencing it in other parts of the analysis.
+A name always precedes the annotation label and can consist of any common printable character that is neither whitespace 
+nor a colon, since a colon (`:`) separates the name from the label (e.g., `superman_theme: theme|sent`).
+Names should be unique within a single analysis so that they can be used to identify a particular timespan unambiguously.
+Please note that names such as `A`, `a` or `α` (alpha) evoke the expectancy of a corresponding timespan `B`, `b` or `β` 
+(beta) on the same analytical level, probably as name of the right-adjacent timespan. Also keep in mind that the names 
+`A` and `B` are conventionally used to name the two sections of a `piece|ABA` (piece realized as A-B-A).
+
+Names can be used to indicate **distant repetitions** of material, be they exact, varied, partial, or mere allusions.
+A label followed by a name in square brackets (`[]`) indicates an exact (or transposed) repetition of the referenced material.
+For example, `coda|sent [superman_theme]` signifies a coda consisting of a repetition of the material previously named 
+`superman_theme`. A varied repetition can be marked as `[superman_theme']`, a partial repetition as `[superman_theme*]`, 
+and a partial varied repetition as `[superman_theme*']`---although it would be avisable to reserve these symbols
+for shorter timespans on the sub-thematic level. In cases where a repetition of musical material entails a repetition 
+of the analytical sub-tree, the placeholder symbol `% [name]` can be used which, in absence of a named reference,
+stands for an exact repetition of the immediately preceding timespan's sub-tree.
