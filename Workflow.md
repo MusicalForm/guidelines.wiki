@@ -108,11 +108,11 @@ In terms of software you'll need:
 * TiLiA, obviously
 * [ms3_realtime](https://github.com/johentsch/ms3_realtime/) which includes an installation of the `ms3` parser
 
-### Aligning a score with an audio recording
+### Aligning a score with an audio recording {#sec-audio_score_alignment}
 
 #### Generate an aligned beat grid
 
-The first step is to generate a `<filename>.tilia.csv` file containing a beat grid for the score,
+The first step is to generate a `<filename>.beatgrid.csv` file containing a beat grid for the score,
 mapped to the corresponding timecodes in the recording.
 
 What you need:
@@ -169,9 +169,37 @@ Instructions are in the [same document over there @ ms3_realtime](https://github
       2. Use the `beats2measuregrid.py` script to convert the files to TiLiA's CSV format.
 4. Create TiLiA files manually.
 
-### Re-align an existing TiLiA analyses
+### Re-align an existing TiLiA file
 
-1. What you need:
-   * the TiLiA project exported to JSON
-   * the audio file to re-align the project to
-   * a MuseScore file corresponding to the recording (e.g. when someone does not play repeats, these repeats need to be removed from the score)
+This documents what to do in order to re-align the timelines in an existing TiLiA file with a different recording.
+
+**Requirements**
+
+* A recording featuring the same flow through the score as reflected in the TiLiA file.
+* A MuseScore file that unfolds correctly to that same file.
+* The TiLiA file needs to have a beat grid with the correct sequence of measure numbers.
+
+For example, a 16-bar score in which the first 8 bars are repeated goes together with 
+
+* a recording that plays the first 8 bars twice, followed by bars 9-16,
+* a TiLiA file with a beat grid that has measure numbers 1-8, then again 1-8, then 9-16.
+
+**Preliminaries**
+
+Clone https://github.com/TimeToAlign/dashboard and, in a new virtual Python environment, 
+execute `pip install -r requirements.txt` to install the dependencies.
+
+**Process**
+
+1. Export the TiLiA file to JSON (File => Export => JSON).
+2. Follow the procedure [above](#sec-audio_score_alignment) to create the `.beatgrid.csv` file which
+   aligns the score with the new recording.
+3. Activate the correct virtual environment and execute 
+
+   ```bash
+   python processing/notebooks/tilia_warp.py path/to/tilia_export.json path/to/piece.beatgrid.csv
+   ```
+   
+    This will output one CSV file per timeline in the TiLiA file with adjusted timecodes.
+   
+4. Create a new TiLiA file, add the local recording file, and import the CSV files one by one.
