@@ -59,5 +59,13 @@ To avoid ambiguous references, it is possible to assign unique custom names to c
 
 Uncertain labels can be highlighted using a question mark. There are also cases where the form can be understood in several different ways, which are either mutually exclusive analytical perspectives, or different formal models being used at the same time. One example of "multidimensional form" could be the main theme zone of a sonata form being structured as a fugue, which invites two different modes of decoding the form at the same time. In both cases, one should open a seperate hierarchy timeline and use it as an addition to add the other layer for the relevant passage.
 
+# Common gotchas
+
+* `%` used only for entire sections/sub-trees, not for immediate repetition of individual labels (`!`, `!!`, ...) should be used for that).
+* `cbi` = compound basic idea vs. `ci` = contrasting idea
+* forgetting to add names + references where material is repeated
+* duplicating/copying a sub-tree rather than using a reference to the original (use `% [name]` instead)
+* including an alternative label separated by a hyphen (`-`) which would, however, invalidate the parent level if substituted (use a separate hierarchy timeline instead)
+* designating `cad` as type (following a pipe symbol `|cad`) rather than as cadential function
 
 # References
