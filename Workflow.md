@@ -205,3 +205,13 @@ execute `pip install -r requirements.txt` to install the dependencies.
     This will output one CSV file per timeline in the TiLiA file with adjusted timecodes.
    
 4. Create a new TiLiA file, add the local recording file, and import the CSV files one by one.
+
+## Exporting a TiLiA file to one CSV file per timeline
+
+Simply use the re-alignment script `tilia_warp.py` passing only the exported JSON file as argument:
+
+```bash
+python processing/notebooks/tilia_warp.py path/to/tilia_export.json
+```
+
+By default, the CSV files will be exported to the same folder as the JSON file.
