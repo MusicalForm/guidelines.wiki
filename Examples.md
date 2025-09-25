@@ -2,6 +2,27 @@
 title: Examples
 ---
 
+# Formal prototypes
+
+## Sentence
+
+[![Prototypical sentence](figs/prototypical_sentence.png)](figs/prototypical_sentence.png){#fig-sentence_prototype_example}
+
+A prototypical sentence consists of a presentation phrase (`pres`) and a continuation phrase (`cont`).
+The typical presentation phrase consists of a basic idea (`bi`) and its repetition (`bi!`).
+The typical continuation phrase consists of a fragmentation (`frag`) and a cadential unit (`cad`).
+
+A typical variant of the presentation is a cbi (compound basic idea) consisting of two different basic ideas (`bi` and `ci`).
+In contrast to an antecedent (which also consists of two different ideas), a cbi does end on a cadence.
+
+Continuation phrases come with a lot of variety. For instance, a continuation could morph the fragmentation into a 
+cadential phrase (`frag > cad`) or skip fragmentation altogether. 
+Alternatively, a continuation could be expanded by replacing the fragmentation with yet another idea, 
+which we would label as `conti` (continuation idea) and which could itself be repeated (`conti!`) before the cadential unit.
+The full richness of possible continuations is one of our exploratory project goals. 
+
+# Examples of annotated pieces
+
 # F. Chopin - Mazurka in A-flat major, op. 24, no. 3
 
 * TiLiA file: [chopin_24-3_example.tla](https://github.com/MusicalForm/annotation_pilot/blob/main/TiLiA/BI89-3op24-3.tla)
