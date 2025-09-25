@@ -36,16 +36,13 @@ For example, we read the label `1st_theme|sent` as "theme, realized as a sentenc
 Furthermore, a timespan can be **named**, which is useful for referencing it in other parts of the analysis.
 A name always precedes the annotation label and can consist of any common printable character that is neither whitespace 
 nor a colon, since a colon (`:`) separates the name from the label (e.g., `superman_theme: theme|sent`).
-Names should be unique within a single analysis so that they can be used to identify a particular timespan unambiguously.
-Please note that names such as `A`, `a` or `α` (alpha) evoke the expectancy of a corresponding timespan `B`, `b` or `β` 
-(beta) on the same analytical level, probably as name of the right-adjacent timespan. Also keep in mind that the names 
-`A` and `B` are conventionally used to name the two sections of a `piece|ABA` (piece realized as A-B-A).
+Names should be unique within a single analysis so that they can be used to identify a particular timespan unambiguously. For the sake of intelligibility, please try to use descriptive ("`main_theme`", "`fate_motif`") or at least consistent naming schemes ("`a`, `b`", "`α`, `β`"). 
 
 Names can be used to indicate **distant repetitions** of material, be they exact, varied, partial, or mere allusions.
 A label followed by a name in square brackets (`[]`) indicates an exact (or transposed) repetition of the referenced material.
 For example, `coda|sent [superman_theme]` signifies a coda consisting of a repetition of the material previously named 
 `superman_theme`. A varied repetition can be marked as `[superman_theme']`, a partial repetition as `[superman_theme*]`, 
-and a partial varied repetition as `[superman_theme*']`---although it would be avisable to reserve these symbols
-for shorter timespans on the sub-thematic level. In cases where a repetition of musical material entails a repetition 
-of the analytical sub-tree, the placeholder symbol `% [name]` can be used which, in absence of a named reference,
-stands for an exact repetition of the immediately preceding timespan's sub-tree.
+and a partial varied repetition as `[superman_theme*']`. In cases where a repetition of musical material entails a repetition 
+of the analytical sub-tree, e. g. for a section enclosed between repeat signs or a da capo. The placeholder symbol `% [name]` can be used which, in absence of a named reference, stands for an exact repetition of the immediately preceding timespan's sub-tree.
+
+**Sequences** are a special type of local repetition. Here The label `model` (= `mod`) is used to identify the original part of the music that is then repeated on different scale degrees throughout the sequence. The sequential repeats are labeled as seq and may also be counted using '!', as normal repeats. 
