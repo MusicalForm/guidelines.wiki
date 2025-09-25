@@ -23,7 +23,9 @@ Miscellaneous Workflow Advice:
 * The saved .tla files cannot be opened by simply clicking on them. This means you always have to open the app first and then the file from the app.
 * Save your file regularly to avoid losing progress. You are advised to track changes via git to better remedy file corruption.
 * If the app crashes while you have not saved for a long time, you can check whether a file has been saved in the ‘Autosaves’ folder (File => Open Autosaves Folder => Copy path; then File => Open => Select path to Autosaves folder and open the last saved version)
-* Depending on what you find easier for the music, you may either proceed from larger sections to smaller ones in a top-down way (=> create child, then split the child, shortcut: s), or identify small formal units and group them upwards (shortcut: g).
+* Depending on what you find easier for the music, you may either proceed 
+  * from larger sections to smaller ones in a top-down way: move the top-level up several times, create child, then split the child using shortcut `s`, add levels to split children etc., 
+  * or identify small formal units and group them upwards by selecting adjacent components (Ctrl-click or drawing a rectangle) and grouping them (shortcut: g).
 
 Please refer to the **Principles** page for more detailed guidance on how to use the app in the context of this project.
 
