@@ -13,7 +13,7 @@ The typical presentation phrase consists of a basic idea (`bi`) and its repetiti
 The typical continuation phrase consists of a fragmentation (`frag`) and a cadential unit (`cad`).
 
 A typical variant of the presentation is a cbi (compound basic idea) consisting of two different basic ideas (`bi` and `ci`).
-In contrast to an antecedent (which also consists of two different ideas), a cbi does end on a cadence.
+In contrast to an antecedent (which also consists of two different ideas), a cbi does not end on a cadence.
 
 Continuation phrases come with a lot of variety. For instance, a continuation could morph the fragmentation into a 
 cadential phrase (`frag > cad`) or skip fragmentation altogether. 
