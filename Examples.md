@@ -19,7 +19,27 @@ Continuation phrases come with a lot of variety. For instance, a continuation co
 cadential phrase (`frag > cad`) or skip fragmentation altogether. 
 Alternatively, a continuation could be expanded by replacing the fragmentation with yet another idea, 
 which we would label as `conti` (continuation idea) and which could itself be repeated (`conti!`) before the cadential unit.
-The full richness of possible continuations is one of our exploratory project goals. 
+The full richness of possible continuations is one of our exploratory project goals.
+
+## Rhymes
+
+Rhymes are relations between mid-level timespans (phrases, sections).
+Following Y. Greenberg, we define a rhyme as a significant match between the beginnings or the endings of two mid-level timespans.
+
+### Start rhyme (Anaphora)
+
+Periods are typical examples of start rhymes because, by definition, there needs to be a significant match between the start of the antecedent and the start of the consequent. 
+
+### End rhyme
+
+Greenberg (2022, p. 64) defines an end rhyme as "a significant matching between the endings of the two halves".
+
+A balanced binary-form movement 
+
+<img width="902" height="1068" alt="image" src="https://github.com/user-attachments/assets/bea8fd0c-db35-4faf-b784-274fd25f8d91" />
+
+*Example 4.6 from Greenberg (2022). End rhymes in Froberger's Suite no. 4 in F Major, FbWV 604 (1649). a) and b) are from the Allemand, whereas c) is a rhyme from the Courant.*
+
 
 # Examples of annotated pieces
 
