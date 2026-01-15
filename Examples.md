@@ -32,13 +32,11 @@ Periods are typical examples of start rhymes because, by definition, there needs
 
 ### End rhyme
 
-Greenberg (2022, p. 64) defines an end rhyme as "a significant matching between the endings of the two halves".
-
-A balanced binary-form movement 
+Greenberg (2022, p. 64) defines an end rhyme as "a significant matching between the endings of the two halves". A common example is the [balanced binary form].
 
 <img width="902" height="1068" alt="image" src="https://github.com/user-attachments/assets/bea8fd0c-db35-4faf-b784-274fd25f8d91" />
 
-*Example 4.6 from Greenberg (2022). End rhymes in Froberger's Suite no. 4 in F Major, FbWV 604 (1649). a) and b) are from the Allemand, whereas c) is a rhyme from the Courant.*
+*Example 4.6 from Greenberg (2022, p. 80). End rhymes in Froberger's Suite no. 4 in F Major, FbWV 604 (1649). a) and b) are from the Allemand, whereas c) is a rhyme from the Courant.*
 
 
 # Examples of annotated pieces
