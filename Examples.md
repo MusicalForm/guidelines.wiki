@@ -64,10 +64,8 @@ Greenberg (2022, p. 64) defines an end rhyme as "a significant matching between 
 ## Presentation
 
 According to Caplin (2012, p. 362) a presentation function can be loosened weakening the tonic prolongation.
-An extreme case of that procedure happens when all all the harmonies are placed over a dominant pedal, as in the subordinate theme of Bethoven's  Piano Sonata in F Minor, Op. 2, No. 1, mm. 20-48 (Example 9.3, p. 268-269). I am not sure Caplin is thiking only of the case when this happens after a transition, though.
+An extreme case of that procedure happens when all all the harmonies are placed over a dominant pedal, as in the subordinate theme of Beethoven's  Piano Sonata in F Minor, Op. 2, No. 1, mm. 20-48 (Example 9.3, p. 268-269). I am not sure Caplin is thinking only of the case when this happens after a transition, though.
 
-
-Example 9.3 , i, 20-48
 
 # Examples of annotated pieces
 
