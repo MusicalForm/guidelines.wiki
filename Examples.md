@@ -23,11 +23,21 @@ The full richness of possible continuations is one of our exploratory project go
 
 ### Idiosyncratic Sentences
 
+This example is an excerpt consisting of the first section of F. Schubert's *Ländler*, D. 970/4, mm. 1--8.
+
 | [![Schubert D. 790/4 score mm. 1-8](figs/D790landler04_mm1-8.png)](figs/D790landler04_mm1-8.png)    |
 |-----------------------------------------------------------------------------------------------------|
 | [![Schubert D. 790/4 first version](figs/D790landler04_first.png)](figs/D790landler04_first.png)    |
 | [![Schubert D. 790/4 second version](figs/D790landler04_second.png)](figs/D790landler04_second.png) |
 
+In the first analysis, the sentence's continuation begins with a `bi` which is misguided in two important ways:
+
+* the formal function `bi` is repeated, supposedly, because the material of `a` re-occurs, which does not, *per se*  warrant a repetition of the form-functional label
+* `bi` contradicts the interpretation of the parent node as a `continuation`: `bi`, intrinsically, has presentation function
+
+Apart from that, the analysis does not account for the fragmentation in mm. 3-4.
+
+The second analysis tries to remedy these points, revealing this phrase's idiosyncrasy. Here, the fragmentation is taken as justification for making the continuation start in m. 3. Following the fragmentation, this continuation is completed by a cadential (sub-)phrase that picks up the material of the basic idea (`a`) and places it into the harmonic context of the cadence's pre-dominant stage ([a°]). The formal function `development`, here highlights the varied re-statement of the basic idea's material in terms of a temporal middle function. The last two measures are labelled as a cadential idea (`cadi`) because they introduce an idea that is picked up and sequenced in the second section of this piece.  
 
 ## Rhymes
 
