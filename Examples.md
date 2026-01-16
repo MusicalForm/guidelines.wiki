@@ -21,6 +21,14 @@ Alternatively, a continuation could be expanded by replacing the fragmentation w
 which we would label as `conti` (continuation idea) and which could itself be repeated (`conti!`) before the cadential unit.
 The full richness of possible continuations is one of our exploratory project goals. 
 
+## Presentation
+
+According to Caplin (2012, p. 362) a presentation function can be loosened weakening the tonic prolongation.
+An extreme case of that procedure happens when all all the harmonies are placed over a dominant pedal, as in the subordinate theme of Bethoven's  Piano Sonata in F Minor, Op. 2, No. 1, mm. 20-48 (Example 9.3, p. 268-269). I am not sure Caplin is thiking only of the case when this happens after a transition, though.
+
+
+Example 9.3 , i, 20-48
+
 # Examples of annotated pieces
 
 # F. Chopin - Mazurka in A-flat major, op. 24, no. 3
