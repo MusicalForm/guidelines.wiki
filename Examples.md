@@ -21,6 +21,14 @@ Alternatively, a continuation could be expanded by replacing the fragmentation w
 which we would label as `conti` (continuation idea) and which could itself be repeated (`conti!`) before the cadential unit.
 The full richness of possible continuations is one of our exploratory project goals.
 
+### Idiosyncratic Sentences
+
+| [![Schubert D. 790/4 score mm. 1-8](figs/D790landler04_mm1-8.png)](figs/D790landler04_mm1-8.png)    |
+|-----------------------------------------------------------------------------------------------------|
+| [![Schubert D. 790/4 first version](figs/D790landler04_first.png)](figs/D790landler04_first.png)    |
+| [![Schubert D. 790/4 second version](figs/D790landler04_second.png)](figs/D790landler04_second.png) |
+
+
 ## Rhymes
 
 Rhymes are relations between mid-level timespans (phrases, sections).
