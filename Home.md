@@ -9,7 +9,7 @@ with `--recursive` option and edit, preview, render and upload the website using
 
 This documentation applies the [Diátaxis](https://diataxis.fr/) approach to documentation.
 
-[![This documentation applies the [Diátaxis](https://diataxis.fr/) approach to documentation.](figs/diataxis.webp "Diátaxis schema")](figs/diataxis.webp){#fig-diataxis}
+[![This documentation applies the [Diátaxis](https://diataxis.fr/) approach to documentation.](figs/diataxis.webp)](figs/diataxis.webp)
 
 Pages that **can** be edited here in the wiki are:
 
@@ -18,13 +18,13 @@ Pages that **can** be edited here in the wiki are:
   * [Principles](Principles.md): Basic rules that should always hold
 * How-To (ToDo): Instructions for analysing individual styles and particular tasks
   * [Workflow](Workflow.md): Learn about the annotation tool
+* Explanations (ToDo): Our rationales for modelling things a certain way; sub-pages should correspond to vignette pages
+  * [Examples](Examples.md): Example analyses and discussions thereof
 * Reference:
   * [Syntax](Syntax.md): Syntactic rules of how labels can be combined, enhanced, and specified (glossary with short 
     definitions)
   * Vocabulary (not editable in the wiki)
   * Vignettes (ToDo): One sub-page per thing, e.g. one for the sentence, one for binary forms, one for syntax, etc.
-* Explanations (ToDo): Our rationales for modelling things a certain way; sub-pages should correspond to vignette pages
-  * [Examples](Examples.md): Example analyses and discussions thereof
 
 
 Pages that **cannot** be edited here (only in the [guidelines repo](https://github.com/MusicalForm/guidelines)) are:
