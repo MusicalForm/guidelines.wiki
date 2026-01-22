@@ -1,7 +1,9 @@
 ---
 title: Curtain & Thematic Introduction
 ---
-# Thematic introduction
+
+# Thematic introduction (#sec-thematic_introduction)
+
 
 Before-the-beggining function on the intrathematic level.
 From Caplin's glossary: "A framing function that expresses the sense of “before-thebeginning.” It consists of a brief passage prolonging tonic (sometimes, dominant)
