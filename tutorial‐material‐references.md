@@ -1,4 +1,9 @@
-# Introduction
+---
+title: Material Thematic Analysis for Form
+---
+
+# Tutorial: Material Thematic Analysis for Form
+## Introduction
 
 The following analytical sketch outlines the broader form of the first movement of Fryderyk Chopin’s second piano sonata in b-flat minor, op. 35 (1838). 
 
