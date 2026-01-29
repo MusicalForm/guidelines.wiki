@@ -2,7 +2,7 @@
 title: Curtain & Thematic Introduction
 ---
 
-# Thematic introduction (#sec-thematic_introduction)
+# Thematic introduction {#sec-thematic_introduction}
 
 
 Before-the-beggining function on the intrathematic level.
