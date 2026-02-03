@@ -8,7 +8,7 @@ Before starting to annotate musical forms, it is useful to familiarize oneself w
 
 (1) **Segmentation**: The auditory stream of events is usually subdivided (or grouped) into larger chunks of events. Segmentation may be based on a variety of factors such as gestalt principles or closing patterns (e.g., cadences). Furthermore, adjacent groups may be disjunct or conjunct to each other (phrase overlap).
 
-(2) **Hierarchy**: Groups of events can be combined into ever larger groups, thus creating hierarchical relationships between them. Groups located at different hierarchical are related by containment.
+(2) **Hierarchy**: Groups of events can be combined into ever larger groups, thus creating hierarchical relationships between them. Groups located at different hierarchical levels are related by containment.
 
 (3) **Functionality**: Groups do not only occur at a certain temporal position within the overall structure; they can also express their form-functionality (i.e., their temporal qualities) through their _intrinsic_ features (see below: interfaces with musical form). They may project a sense of beginning, middle, or end at different hierarchical levels. The formal function conveyed by a group may or may not coincide with the group's temporal position. For instance, a larger formal unit may start with a cadential pattern (hence an ending function) or with a sequence (hence a middle function).
 
