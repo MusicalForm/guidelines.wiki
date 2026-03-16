@@ -47,9 +47,12 @@ and *Comments* provides free-text notes such as "weak cadence" or
 ### Formal function
 
 The one thing that can never be absent from a label is a *formal
-function*. It expresses what role a segment plays in its context:
-`ant` (antecedent), `cont` (continuation), `cad` (cadential idea),
-`bi` (basic idea), and so on. In @fig-form the bottom level shows
+function*. Every formal function ultimately derives from the temporal
+qualities *beginning*, *middle*, and *end*: an antecedent is a
+beginning, a continuation is a middle, a cadential idea is an end,
+and so on. The function expresses what role a segment plays in its
+context: `ant` (antecedent), `cont` (continuation), `cad` (cadential
+idea), `bi` (basic idea), and so on. In @fig-form the bottom level shows
 `bi`, `ci`, `cad`, `mod`, `seq`; one level up `a: ant`, `cons`,
 `cont|modseq`. Functions can be *generic* (numbered units like
 `1st_section`) or *specific* (terms from the form-analytic tradition).
@@ -88,10 +91,10 @@ In @fig-form, from top to bottom:
 
 | Level | Labels | What they express |
 |-------|--------|-------------------|
-| 1 | `dance\|simple_binary` | the whole piece and its form type |
-| 2 | `1st_section\|repeated_section`, `2nd_section\|repeated_section` | two repeated halves |
-| 3 | `theme\|pd`, `%!`, `theme\|hyb1`, `%!` | themes with their types; `%!` repeats the preceding subtree |
-| 4 | `a: ant`, `cons`, `ant [a*]`, `ant!`, `cont\|modseq` | phrase-level functions |
+| 1 | `dance|simple_binary` | the whole piece and its form type |
+| 2 | `1st_section|repeated_section`, `2nd_section|repeated_section` | two repeated halves |
+| 3 | `theme|pd`, `%!`, `theme|hyb1`, `%!` | themes with their types; `%!` repeats the preceding subtree |
+| 4 | `a: ant`, `cons`, `ant [a*]`, `ant!`, `cont|modseq` | phrase-level functions |
 | 5 | `bi`, `ci`, `h: ci`, `ci [h~]`, `mod [a*]`, `seq`, `cad` | individual ideas |
 
 The `%` symbol signifies that the previous form-functional subtree
