@@ -49,7 +49,7 @@ and *Comments* provides free-text notes such as "weak cadence" or
 The one thing that can never be absent from a label is a *formal
 function*. Every formal function ultimately derives from the temporal
 qualities *beginning*, *middle*, and *end*: an antecedent is a
-beginning, a continuation is a middle, a cadential idea is an end,
+beginning, a continuation is a middle(+end), a cadential idea is an end,
 and so on. The function expresses what role a segment plays in its
 context: `ant` (antecedent), `cont` (continuation), `cad` (cadential
 idea), `bi` (basic idea), and so on. In @fig-form the bottom level shows
@@ -101,7 +101,7 @@ The `%` symbol signifies that the previous form-functional subtree
 repeats (all child levels are understood to recur, so they need not be
 duplicated). When the *music* also repeats — not just the functional
 structure — combine it with the exact-repetition operator `!`,
-yielding `%!`. Both halves of the Ländler are written-out repeats,
+yielding `%!`. Both halves of the Ländler are repeated (the first repeat being written-out),
 hence `%!`. See [Repeating a subtree](../Syntax.md#repeating-a-subtree).
 
 
@@ -132,15 +132,15 @@ and need no name: operators are appended directly to the label.
 `seq` following `mod` implies sequential repetition of the model.
 The available operators:
 
-| Operator | Meaning |
-|----------|---------|
-| `!` | exact repetition |
-| `~` | ornamentation |
-| `*` | truncated repetition |
-| `**` | interpolation |
-| `^` | local transposition |
-| `°` | harmonic adaptation |
-| `+` | extension / expansion |
+| Operator | Meaning                          |
+|----------|----------------------------------|
+| `!` | exact repetition                 |
+| `~` | ornamentation                    |
+| `*` | truncated repetition             |
+| `**` | interpolation                    |
+| `^` | local transposition              |
+| `°` | adaptation to new formal context |
+| `+` | extension / expansion            |
 
 These can be combined and appear in both named brackets and anonymous
 shorthand. See [Material content and
@@ -150,10 +150,10 @@ specification.
 
 ### Common gotchas
 
-- `%` is for entire subtrees; use `!` for repeating a single component.
 - `cbi` (compound basic idea) and `ci` (contrasting idea) are different.
 - `cad` is a function, not a type: write `cad`, not `|cad`.
 - Do not duplicate subtrees by hand; use `%` or `% [name]`.
+- `%` is for repeating entire subtrees; `!` means that (some of the referenced) material repeats exactly. An exact repetition interpreted to have the same form tree is written as `%!`, but when its an earlier named sub-tree that repeats, we use `% [name!]` (regular material-reference syntax).
 - Assign names whenever material recurs at a distance; anonymous
   references only work for immediate repetitions.
 
